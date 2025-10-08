@@ -24,9 +24,9 @@ This repository contains a collection of YANG modules:
   * ETSI standard YANG modules
   * MEF standard YANG modules
   * Broadband Forum standard YANG modules
-  * Vendor-specific YANG modules
+  * Vendor-specific YANG modules 
 
-# Contribution Procedures
+# Contribution Proceduress
 
 ## Direct Contributions
 
